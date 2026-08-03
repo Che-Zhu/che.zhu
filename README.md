@@ -16,10 +16,10 @@ I work across AI agents, developer tooling, cloud infrastructure, and full-stack
 <!-- ACTIVITY:START -->
 <table align="center">
   <tr>
-    <td align="center"><strong>2,434</strong><br /><sub>Fulling stars</sub></td>
-    <td align="center"><strong>177</strong><br /><sub>Merged PRs</sub></td>
-    <td align="center"><strong>187</strong><br /><sub>Pull Requests</sub></td>
-    <td align="center"><strong>430</strong><br /><sub>Commits</sub></td>
+    <td align="center"><strong>2,439</strong><br /><sub>Fulling stars</sub></td>
+    <td align="center"><strong>180</strong><br /><sub>Merged PRs</sub></td>
+    <td align="center"><strong>190</strong><br /><sub>Pull Requests</sub></td>
+    <td align="center"><strong>454</strong><br /><sub>Commits</sub></td>
     <td align="center"><strong>18</strong><br /><sub>Contributed projects</sub></td>
   </tr>
 </table>
